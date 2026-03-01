@@ -1,0 +1,39 @@
+body {
+  background-color: #1a1a1a;
+  color: #00ff00; /* Classic Snake Green */
+  font-family: "Courier New", Courier, monospace;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.game-container {
+  text-align: center;
+}
+
+#gameCanvas {
+  border: 5px solid #555;
+  background-color: #000;
+  box-shadow: 0 0 20px rgba(0, 255, 0, 0.2);
+}
+
+#scoreBoard {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+button {
+  background: #00ff00;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #00cc00;
+}
